@@ -118,11 +118,11 @@ continuation training, configuration overrides and formation-energy probing.
 
 ```bibtex
 @inproceedings{zhang2026crystalrepa,
-  title={CrystalREPA: Transferring Physical Priors from Universal MLIPs to Crystal Generative Models},
-  author={Zhang, Chengqian and Jin, Yucheng and Zhang, Duo and Li, Tiejun and Wang, Han},
-  booktitle={Advances in Neural Information Processing Systems},
+  title={Crystal{REPA}: Transferring Physical Priors from Universal {MLIP}s to Crystal Generative Models},
+  author={Chengqian Zhang and Yucheng Jin and Duo Zhang and Tiejun Li and Han Wang},
+  booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
   year={2026},
-  url={https://arxiv.org/abs/2605.08960}
+  url={https://openreview.net/forum?id=CNnIIFw6WS}
 }
 ```
 
